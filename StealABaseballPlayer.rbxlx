@@ -1,0 +1,699 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<Meta name="ExplicitAutoJoints">true</Meta>
+
+<Item class="Workspace" referent="RBX1">
+  <Properties><string name="Name">Workspace</string></Properties>
+
+  <Item class="Part" referent="RBX2">
+    <Properties>
+      <string name="Name">Baseplate</string>
+      <CoordinateFrame name="CFrame"><X>0</X><Y>-10</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+      <Vector3 name="size"><X>512</X><Y>20</Y><Z>512</Z></Vector3>
+      <bool name="Anchored">true</bool>
+      <int name="BrickColor">37</int>
+    </Properties>
+  </Item>
+
+  <Item class="Folder" referent="RBX3">
+    <Properties><string name="Name">Stadium</string></Properties>
+
+    <Item class="Part" referent="RBX4">
+      <Properties>
+        <string name="Name">StadiumField</string>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+        <Vector3 name="size"><X>60</X><Y>1</Y><Z>60</Z></Vector3>
+        <bool name="Anchored">true</bool>
+        <int name="BrickColor">28</int>
+      </Properties>
+    </Item>
+
+    <Item class="Part" referent="RBX5">
+      <Properties>
+        <string name="Name">DepositPad</string>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>1.5</Y><Z>-20</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+        <Vector3 name="size"><X>12</X><Y>1</Y><Z>12</Z></Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <int name="BrickColor">24</int>
+      </Properties>
+    </Item>
+
+    <Item class="SpawnLocation" referent="RBX6">
+      <Properties>
+        <string name="Name">SpawnLocation</string>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>1.5</Y><Z>8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+        <Vector3 name="size"><X>8</X><Y>1</Y><Z>8</Z></Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="Neutral">true</bool>
+        <int name="BrickColor">1</int>
+      </Properties>
+    </Item>
+  </Item>
+
+  <Item class="Folder" referent="RBX7">
+    <Properties><string name="Name">Treadmills</string></Properties>
+
+    <Item class="Part" referent="RBX8">
+      <Properties>
+        <string name="Name">Treadmill</string>
+        <CoordinateFrame name="CFrame"><X>-25</X><Y>1.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+        <Vector3 name="size"><X>4</X><Y>1</Y><Z>8</Z></Vector3>
+        <bool name="Anchored">true</bool>
+        <int name="BrickColor">23</int>
+      </Properties>
+    </Item>
+
+    <Item class="Part" referent="RBX9">
+      <Properties>
+        <string name="Name">Treadmill</string>
+        <CoordinateFrame name="CFrame"><X>-25</X><Y>1.5</Y><Z>10</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+        <Vector3 name="size"><X>4</X><Y>1</Y><Z>8</Z></Vector3>
+        <bool name="Anchored">true</bool>
+        <int name="BrickColor">23</int>
+      </Properties>
+    </Item>
+
+    <Item class="Part" referent="RBX10">
+      <Properties>
+        <string name="Name">Treadmill</string>
+        <CoordinateFrame name="CFrame"><X>-25</X><Y>1.5</Y><Z>20</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+        <Vector3 name="size"><X>4</X><Y>1</Y><Z>8</Z></Vector3>
+        <bool name="Anchored">true</bool>
+        <int name="BrickColor">23</int>
+      </Properties>
+    </Item>
+  </Item>
+
+  <Item class="Part" referent="RBX11">
+    <Properties>
+      <string name="Name">RookieZone</string>
+      <CoordinateFrame name="CFrame"><X>0</X><Y>0.25</Y><Z>120</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+      <Vector3 name="size"><X>120</X><Y>0.5</Y><Z>120</Z></Vector3>
+      <bool name="Anchored">true</bool>
+      <int name="BrickColor">24</int>
+    </Properties>
+  </Item>
+</Item>
+
+<Item class="ServerScriptService" referent="RBX12">
+  <Properties><string name="Name">ServerScriptService</string></Properties>
+
+  <Item class="Script" referent="RBX13">
+    <Properties>
+      <string name="Name">GameServer</string>
+      <ProtectedString name="Source"><![CDATA[-- GameServer (Script, ServerScriptService)
+-- Server-authoritative logic: data, eggs, stealing, boss AI, hatching,
+-- training, cart upgrades, codes, stadium income and offline earnings.
+
+local Players = game:GetService("Players")
+local RS = game:GetService("ReplicatedStorage")
+local DSS = game:GetService("DataStoreService")
+
+local store = DSS:GetDataStore("StealABaseballPlayer_v1")
+
+local CONFIG = {
+	MAX_SPEED = 40,
+	MAX_OFFLINE_SECONDS = 8 * 3600,
+	SAVE_INTERVAL = 60,
+	EGG_RESPAWN = 15,
+	EGG_COUNT = 14,
+	ZONE_CENTER = Vector3.new(0, 0.5, 120),
+	ZONE_RADIUS = 50,
+	BOSS_SPEED = 20,
+	BOSS_AGGRO = 60,
+	BOSS_LEASH = 35,
+	KNOCK_COOLDOWN = 2,
+	TRAINING_RANGE = 25,
+}
+
+local RARITIES = {
+	{ name = "Common", weight = 50, cps = 1 },
+	{ name = "Uncommon", weight = 25, cps = 3 },
+	{ name = "Rare", weight = 13, cps = 10 },
+	{ name = "Epic", weight = 7, cps = 40 },
+	{ name = "Legendary", weight = 3, cps = 150 },
+	{ name = "Mythical", weight = 1.5, cps = 600 },
+	{ name = "Secret", weight = 0.5, cps = 3000 },
+}
+
+local POSITIONS = { "Pitcher", "Catcher", "First Base", "Second Base", "Shortstop", "Third Base", "Outfield" }
+local FIRST = { "Jake", "Marco", "Tyler", "Ray", "Dante", "Luis", "Cody", "Hank", "Eli", "Ben" }
+local LAST = { "Sullivan", "Rivera", "Brooks", "Nakamura", "Keller", "Ortiz", "Dawson", "Vance", "Harlow", "Mendez" }
+
+-- Launch codes
+local CODES = {
+	["430KVISITS"] = { cash = 5000 },
+	["NEWUPDATE1"] = { cash = 2500, speed = 1 },
+	["MORECCU"] = { cartLevel = 1 },
+}
+
+local function capacity(cartLevel) return 2 + cartLevel * 2 end
+local function trainCost(speed) return math.floor(100 * (speed + 1) ^ 1.5) end
+local function cartCost(cartLevel) return math.floor(250 * cartLevel ^ 2) end
+local function walkSpeed(speed) return 16 + speed * 1.5 end
+
+-- Remotes
+local remotes = Instance.new("Folder")
+remotes.Name = "Remotes"
+remotes.Parent = RS
+
+local function makeRemote(name, class)
+	local r = Instance.new(class)
+	r.Name = name
+	r.Parent = remotes
+	return r
+end
+
+local syncEvent = makeRemote("Sync", "RemoteEvent")
+local readyEvent = makeRemote("Ready", "RemoteEvent")
+local trainEvent = makeRemote("Train", "RemoteEvent")
+local upgradeEvent = makeRemote("Upgrade", "RemoteEvent")
+local hatchFn = makeRemote("Hatch", "RemoteFunction")
+local codeFn = makeRemote("RedeemCode", "RemoteFunction")
+
+local profiles = {}      -- saved data per player
+local live = {}          -- session-only data (eggs being carried)
+local saveable = {}      -- false if the load failed (never overwrite save)
+local pendingWelcome = {}
+
+local function newData()
+	return { cash = 0, speed = 0, cartLevel = 1, eggs = 0, collection = {}, redeemed = {}, lastSeen = os.time() }
+end
+
+local function income(d)
+	local total = 0
+	for _, p in ipairs(d.collection) do
+		total += RARITIES[p.r].cps
+	end
+	return total
+end
+
+local function push(plr, msg)
+	local d, l = profiles[plr], live[plr]
+	if not d or not l then return end
+	local ls = plr:FindFirstChild("leaderstats")
+	if ls and ls:FindFirstChild("Cash") then
+		ls.Cash.Value = math.floor(d.cash)
+	end
+	syncEvent:FireClient(plr, {
+		cash = math.floor(d.cash),
+		speed = d.speed,
+		cartLevel = d.cartLevel,
+		eggs = d.eggs,
+		carry = l.carry,
+		capacity = capacity(d.cartLevel),
+		income = income(d),
+		collected = #d.collection,
+		msg = msg,
+	})
+end
+
+local function applySpeed(plr)
+	local d = profiles[plr]
+	local hum = plr.Character and plr.Character:FindFirstChildOfClass("Humanoid")
+	if d and hum then
+		hum.WalkSpeed = walkSpeed(d.speed)
+	end
+end
+
+-- Data persistence
+local function load(plr)
+	local ok, saved = pcall(function()
+		return store:GetAsync("user_" .. plr.UserId)
+	end)
+	local d = newData()
+	if ok and type(saved) == "table" then
+		for k, v in pairs(saved) do
+			d[k] = v
+		end
+	elseif not ok then
+		warn("Load failed for " .. plr.Name)
+	end
+	local elapsed = math.clamp(os.time() - (d.lastSeen or os.time()), 0, CONFIG.MAX_OFFLINE_SECONDS)
+	local earned = math.floor(elapsed * income(d))
+	d.cash += earned
+	d.lastSeen = os.time()
+	profiles[plr] = d
+	live[plr] = { carry = 0 }
+	pendingWelcome[plr] = earned
+	return ok
+end
+
+local function save(plr)
+	local d = profiles[plr]
+	if not d or not saveable[plr] then return end
+	d.lastSeen = os.time()
+	local ok, err = pcall(function()
+		store:SetAsync("user_" .. plr.UserId, d)
+	end)
+	if not ok then
+		warn("Save failed: " .. tostring(err))
+	end
+end
+
+local function setupLeaderstats(plr)
+	local ls = Instance.new("Folder")
+	ls.Name = "leaderstats"
+	local cash = Instance.new("IntValue")
+	cash.Name = "Cash"
+	cash.Parent = ls
+	ls.Parent = plr
+end
+
+-- Eggs in the Rookie zone
+local zoneFolder = Instance.new("Folder")
+zoneFolder.Name = "RookieEggs"
+zoneFolder.Parent = workspace
+
+local bossFolder = Instance.new("Folder")
+bossFolder.Name = "RookieBosses"
+bossFolder.Parent = workspace
+
+local function onEggTouched(egg, hit)
+	local plr = Players:GetPlayerFromCharacter(hit.Parent)
+	local d, l = profiles[plr], live[plr]
+	if not plr or not d or not l then return end
+	if l.carry >= capacity(d.cartLevel) then
+		push(plr, "Your cart is full! Race back to the stadium.")
+		return
+	end
+	l.carry += 1
+	egg.CanTouch = false
+	egg.Transparency = 1
+	task.delay(CONFIG.EGG_RESPAWN, function()
+		egg.Transparency = 0
+		egg.CanTouch = true
+	end)
+	push(plr, "Stole an egg! Carrying " .. l.carry)
+end
+
+local function spawnEgg()
+	local egg = Instance.new("Part")
+	egg.Name = "Egg"
+	egg.Shape = Enum.PartType.Ball
+	egg.Size = Vector3.new(2.5, 2.5, 2.5)
+	egg.Color = Color3.fromRGB(255, 240, 200)
+	egg.Material = Enum.Material.SmoothPlastic
+	egg.Anchored = true
+	egg.CanCollide = false
+	local angle = math.random() * math.pi * 2
+	local dist = math.sqrt(math.random()) * CONFIG.ZONE_RADIUS
+	egg.Position = CONFIG.ZONE_CENTER + Vector3.new(math.cos(angle) * dist, 1.5, math.sin(angle) * dist)
+	egg.Parent = zoneFolder
+	egg.Touched:Connect(function(hit)
+		onEggTouched(egg, hit)
+	end)
+end
+
+for _ = 1, CONFIG.EGG_COUNT do
+	spawnEgg()
+end
+
+-- Stadium deposit
+local function deposit(plr)
+	local d, l = profiles[plr], live[plr]
+	if not d or not l or l.carry <= 0 then return end
+	local n = l.carry
+	d.eggs += n
+	l.carry = 0
+	push(plr, "Deposited " .. n .. " egg(s) into your inventory!")
+end
+
+local stadium = workspace:WaitForChild("Stadium")
+local pad = stadium:WaitForChild("DepositPad")
+pad.Touched:Connect(function(hit)
+	local plr = Players:GetPlayerFromCharacter(hit.Parent)
+	if plr then
+		deposit(plr)
+	end
+end)
+
+-- Boss AI
+local function makeBoss(name, pos)
+	local model = Instance.new("Model")
+	model.Name = name
+
+	local root = Instance.new("Part")
+	root.Name = "HumanoidRootPart"
+	root.Size = Vector3.new(3, 4, 2)
+	root.Color = Color3.fromRGB(170, 20, 20)
+	root.Position = pos
+	root.Parent = model
+
+	local head = Instance.new("Part")
+	head.Name = "Head"
+	head.Size = Vector3.new(2, 1, 1)
+	head.Color = Color3.fromRGB(240, 200, 160)
+	head.CFrame = root.CFrame * CFrame.new(0, 2.5, 0)
+	head.Parent = model
+
+	local weld = Instance.new("WeldConstraint")
+	weld.Part0 = root
+	weld.Part1 = head
+	weld.Parent = root
+
+	local hum = Instance.new("Humanoid")
+	hum.MaxHealth = 1000
+	hum.Health = 1000
+	hum.WalkSpeed = CONFIG.BOSS_SPEED
+	hum.Parent = model
+
+	model.PrimaryPart = root
+	model.Parent = bossFolder
+	return model
+end
+
+local function bossBrain(model, home)
+	local root = model:WaitForChild("HumanoidRootPart")
+	local hum = model:FindFirstChildOfClass("Humanoid")
+	local lastKnock = 0
+
+	-- Touching a thief knocks out part of their eggs
+	root.Touched:Connect(function(hit)
+		local plr = Players:GetPlayerFromCharacter(hit.Parent)
+		local l = plr and live[plr]
+		if not l or l.carry <= 0 then return end
+		if os.clock() - lastKnock < CONFIG.KNOCK_COOLDOWN then return end
+		lastKnock = os.clock()
+		local lost = math.ceil(l.carry / 2)
+		l.carry -= lost
+		push(plr, "The boss knocked out " .. lost .. " egg(s)!")
+	end)
+
+	while model.Parent and hum.Health > 0 do
+		local target, best = nil, CONFIG.BOSS_AGGRO
+		for plr, l in pairs(live) do
+			local char = plr.Character
+			local r = char and char:FindFirstChild("HumanoidRootPart")
+			if r and l.carry > 0 then
+				local dist = (r.Position - root.Position).Magnitude
+				if dist < best then
+					best = dist
+					target = r
+				end
+			end
+		end
+
+		if target then
+			hum:MoveTo(target.Position)
+		elseif (root.Position - home).Magnitude > CONFIG.BOSS_LEASH or math.random() < 0.25 then
+			hum:MoveTo(home + Vector3.new(math.random(-20, 20), 0, math.random(-20, 20)))
+		end
+		task.wait(0.4)
+	end
+end
+
+local bossHomes = {
+	Vector3.new(-30, 3, 115),
+	Vector3.new(30, 3, 125),
+}
+for i, pos in ipairs(bossHomes) do
+	local boss = makeBoss("Boss" .. i, pos)
+	task.spawn(bossBrain, boss, pos)
+end
+
+-- Stadium income (every second)
+task.spawn(function()
+	while true do
+		task.wait(1)
+		for plr, d in pairs(profiles) do
+			d.cash += income(d)
+			push(plr)
+		end
+	end
+end)
+
+-- Rarity roll
+local function rollRarity()
+	local total = 0
+	for _, r in ipairs(RARITIES) do
+		total += r.weight
+	end
+	local x = math.random() * total
+	for i, r in ipairs(RARITIES) do
+		x -= r.weight
+		if x <= 0 then return i end
+	end
+	return 1
+end
+
+-- Hatching
+hatchFn.OnServerInvoke = function(plr)
+	local d = profiles[plr]
+	if not d then return "Still loading, try again." end
+	if d.eggs < 1 then return "No eggs! Steal some from the Rookie Field." end
+	d.eggs -= 1
+	local ri = rollRarity()
+	local p = {
+		n = FIRST[math.random(#FIRST)] .. " " .. LAST[math.random(#LAST)],
+		r = ri,
+		pos = POSITIONS[math.random(#POSITIONS)],
+	}
+	table.insert(d.collection, p)
+	push(plr)
+	return "Hatched " .. p.n .. " (" .. RARITIES[ri].name .. " " .. p.pos .. ")!"
+end
+
+-- Training (must be near a treadmill)
+local function nearTreadmill(plr)
+	local r = plr.Character and plr.Character:FindFirstChild("HumanoidRootPart")
+	if not r then return false end
+	for _, t in ipairs(workspace.Treadmills:GetChildren()) do
+		if (t.Position - r.Position).Magnitude < CONFIG.TRAINING_RANGE then
+			return true
+		end
+	end
+	return false
+end
+
+trainEvent.OnServerEvent:Connect(function(plr)
+	local d = profiles[plr]
+	if not d then return end
+	if not nearTreadmill(plr) then
+		push(plr, "Stand near a treadmill to train!")
+		return
+	end
+	if d.speed >= CONFIG.MAX_SPEED then
+		push(plr, "Max speed reached!")
+		return
+	end
+	local cost = trainCost(d.speed)
+	if d.cash < cost then
+		push(plr, "Training costs " .. cost .. " cash.")
+		return
+	end
+	d.cash -= cost
+	d.speed += 1
+	applySpeed(plr)
+	push(plr, "Speed up! Now level " .. d.speed)
+end)
+
+-- Cart upgrades
+upgradeEvent.OnServerEvent:Connect(function(plr)
+	local d = profiles[plr]
+	if not d then return end
+	local cost = cartCost(d.cartLevel)
+	if d.cash < cost then
+		push(plr, "Cart upgrade costs " .. cost .. " cash.")
+		return
+	end
+	d.cash -= cost
+	d.cartLevel += 1
+	push(plr, "Cart upgraded to level " .. d.cartLevel .. "!")
+end)
+
+-- Codes
+codeFn.OnServerInvoke = function(plr, text)
+	local d = profiles[plr]
+	if not d then return "Still loading, try again." end
+	local code = string.upper((string.gsub(text or "", "%s+", "")))
+	local reward = CODES[code]
+	if not reward then return "Invalid code." end
+	if d.redeemed[code] then return "You already redeemed that code." end
+	d.redeemed[code] = true
+	d.cash += reward.cash or 0
+	d.speed = math.min(d.speed + (reward.speed or 0), CONFIG.MAX_SPEED)
+	d.cartLevel += reward.cartLevel or 0
+	applySpeed(plr)
+	push(plr)
+	return "Code redeemed!"
+end
+
+-- Client says it's ready: send state and any offline-earnings message
+readyEvent.OnServerEvent:Connect(function(plr)
+	local earned = pendingWelcome[plr]
+	pendingWelcome[plr] = nil
+	local text = nil
+	if earned and earned > 0 then
+		text = "Welcome back! You earned " .. earned .. " cash while away."
+	end
+	push(plr, text)
+end)
+
+-- Player lifecycle
+local function onPlayerAdded(plr)
+	setupLeaderstats(plr)
+	saveable[plr] = load(plr)
+	plr.CharacterAdded:Connect(function()
+		if live[plr] then
+			live[plr].carry = 0 -- dying drops the eggs you were carrying
+		end
+		task.wait()
+		applySpeed(plr)
+	end)
+	if plr.Character then
+		applySpeed(plr)
+	end
+end
+
+Players.PlayerAdded:Connect(onPlayerAdded)
+for _, p in ipairs(Players:GetPlayers()) do
+	task.spawn(onPlayerAdded, p)
+end
+
+Players.PlayerRemoving:Connect(function(plr)
+	save(plr)
+	profiles[plr] = nil
+	live[plr] = nil
+	saveable[plr] = nil
+	pendingWelcome[plr] = nil
+end)
+
+task.spawn(function()
+	while true do
+		task.wait(CONFIG.SAVE_INTERVAL)
+		for plr in pairs(profiles) do
+			save(plr)
+		end
+	end
+end)
+
+game:BindToClose(function()
+	for plr in pairs(profiles) do
+		save(plr)
+	end
+end)
+]]></ProtectedString>
+    </Properties>
+  </Item>
+</Item>
+
+<Item class="ReplicatedStorage" referent="RBX14">
+  <Properties><string name="Name">ReplicatedStorage</string></Properties>
+</Item>
+
+<Item class="StarterPlayer" referent="RBX15">
+  <Properties><string name="Name">StarterPlayer</string></Properties>
+
+  <Item class="StarterPlayerScripts" referent="RBX16">
+    <Properties><string name="Name">StarterPlayerScripts</string></Properties>
+
+    <Item class="LocalScript" referent="RBX17">
+      <Properties>
+        <string name="Name">HUD</string>
+        <ProtectedString name="Source"><![CDATA[-- HUD (LocalScript, StarterPlayerScripts)
+-- Shows cash, speed, carry, eggs and income; buttons for hatch, train, cart upgrade and codes.
+
+local Players = game:GetService("Players")
+local RS = game:GetService("ReplicatedStorage")
+local player = Players.LocalPlayer
+
+local remotes = RS:WaitForChild("Remotes")
+local syncEvent = remotes:WaitForChild("Sync")
+local readyEvent = remotes:WaitForChild("Ready")
+local trainEvent = remotes:WaitForChild("Train")
+local upgradeEvent = remotes:WaitForChild("Upgrade")
+local hatchFn = remotes:WaitForChild("Hatch")
+local codeFn = remotes:WaitForChild("RedeemCode")
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "BaseballHUD"
+gui.ResetOnSpawn = false
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local function makeLabel(y)
+	local l = Instance.new("TextLabel")
+	l.Size = UDim2.new(0, 260, 0, 26)
+	l.Position = UDim2.new(0, 12, 0, y)
+	l.BackgroundColor3 = Color3.fromRGB(30, 90, 160)
+	l.TextColor3 = Color3.new(1, 1, 1)
+	l.Font = Enum.Font.GothamBold
+	l.TextSize = 16
+	l.Text = ""
+	l.Parent = gui
+	return l
+end
+
+local cashLabel = makeLabel(12)
+local speedLabel = makeLabel(42)
+local carryLabel = makeLabel(72)
+local eggLabel = makeLabel(102)
+local incomeLabel = makeLabel(132)
+
+local msgLabel = Instance.new("TextLabel")
+msgLabel.Size = UDim2.new(0, 560, 0, 32)
+msgLabel.Position = UDim2.new(0.5, -280, 1, -150)
+msgLabel.BackgroundTransparency = 0.3
+msgLabel.BackgroundColor3 = Color3.new(0, 0, 0)
+msgLabel.TextColor3 = Color3.new(1, 1, 1)
+msgLabel.Font = Enum.Font.GothamBold
+msgLabel.TextSize = 18
+msgLabel.Text = ""
+msgLabel.Parent = gui
+
+local function makeButton(text, x, y, color, onClick)
+	local b = Instance.new("TextButton")
+	b.Size = UDim2.new(0, 170, 0, 40)
+	b.Position = UDim2.new(0.5, x, 1, y)
+	b.BackgroundColor3 = color
+	b.TextColor3 = Color3.new(1, 1, 1)
+	b.Font = Enum.Font.GothamBold
+	b.TextSize = 18
+	b.Text = text
+	b.Parent = gui
+	b.MouseButton1Click:Connect(onClick)
+	return b
+end
+
+local codeBox = Instance.new("TextBox")
+codeBox.Size = UDim2.new(0, 240, 0, 36)
+codeBox.Position = UDim2.new(0.5, -370, 1, -20)
+codeBox.BackgroundColor3 = Color3.new(1, 1, 1)
+codeBox.TextColor3 = Color3.new(0, 0, 0)
+codeBox.Font = Enum.Font.Gotham
+codeBox.TextSize = 18
+codeBox.PlaceholderText = "Enter code"
+codeBox.Text = ""
+codeBox.Parent = gui
+
+makeButton("Hatch Egg", -370, -70, Color3.fromRGB(230, 120, 30), function()
+	msgLabel.Text = hatchFn:InvokeServer()
+end)
+makeButton("Train Speed", -190, -70, Color3.fromRGB(60, 170, 80), function()
+	trainEvent:FireServer()
+end)
+makeButton("Upgrade Cart", -10, -70, Color3.fromRGB(150, 70, 200), function()
+	upgradeEvent:FireServer()
+end)
+makeButton("Redeem Code", -120, -20, Color3.fromRGB(200, 170, 40), function()
+	msgLabel.Text = codeFn:InvokeServer(codeBox.Text)
+end)
+
+syncEvent.OnClientEvent:Connect(function(data)
+	cashLabel.Text = "Cash: " .. data.cash
+	speedLabel.Text = "Speed: " .. data.speed
+	carryLabel.Text = "Carrying: " .. data.carry .. " / " .. data.capacity
+	eggLabel.Text = "Eggs: " .. data.eggs .. "   Cart Lv " .. data.cartLevel
+	incomeLabel.Text = "Income: " .. data.income .. "/s   Players: " .. data.collected
+	if data.msg then
+		msgLabel.Text = data.msg
+	end
+end)
+
+readyEvent:FireServer()
+]]></ProtectedString>
+      </Properties>
+    </Item>
+  </Item>
+</Item>
+</roblox>
